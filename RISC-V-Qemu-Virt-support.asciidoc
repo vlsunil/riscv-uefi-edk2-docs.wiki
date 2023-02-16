@@ -1,7 +1,7 @@
-# Get EDK2 sources from the staging branch.
+# Get EDK2 sources.
 
 ----
-git clone --branch RiscV64QemuVirt --recurse-submodules git@github.com:tianocore/edk2-staging.git edk2
+git clone --recurse-submodule git@github.com:tianocore/edk2.git
 ----
 
 # Build EDK2
