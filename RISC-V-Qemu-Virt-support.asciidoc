@@ -18,7 +18,7 @@ make -C edk2/BaseTools/Source/C
 source edk2/edksetup.sh BaseTools
 build -a RISCV64 --buildtarget RELEASE -p OvmfPkg/RiscVVirt/RiscVVirtQemu.dsc -t GCC5
 ----
-*NOTE: GCC12+ is not supported yet.*
+
 
 # Resize the EDK2 firmware image to 32M
 ----
